@@ -1,1 +1,2 @@
-Welcome to the design_pattern_cpp wiki!
+[工厂模式](https://github.com/brezezee/design_pattern_cpp/wiki/%E5%B7%A5%E5%8E%82%E6%A8%A1%E5%BC%8F)
+
